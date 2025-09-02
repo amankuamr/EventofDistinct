@@ -1,0 +1,266 @@
+/*---==========================
+    Start Contact Section css 
+=========================---*/
+.contact-info-v1 .information-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 30px;
+    padding: 30px;
+    background: #fff;
+    border-radius: 7px;
+    box-shadow: 0px 10px 60px 0px rgba(89, 86, 233, 0.1);
+}
+
+.contact-info-v1 .information-item.no-hover-effect {
+    background: #fff !important;
+    transform: none !important;
+    box-shadow: 0px 10px 60px 0px rgba(89, 86, 233, 0.1) !important;
+}
+
+.contact-info-v1 .information-item.no-hover-effect:hover {
+    background: #fff !important;
+    transform: none !important;
+    box-shadow: 0px 10px 60px 0px rgba(89, 86, 233, 0.1) !important;
+}
+
+.contact-info-v1 .information-item .info h4,
+.contact-info-v1 .information-item .info p,
+.contact-info-v1 .information-item .info .location-info-text {
+    color: inherit !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    z-index: 10 !important;
+    position: relative !important;
+}
+
+.contact-info-v1 .information-item .icon {
+    flex: 0 0 60px;
+    width: 60px;
+    height: 60px;
+    background: var(--blue-dark);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 25px;
+    color: #fff;
+    font-size: 24px;
+}
+
+.contact-info-v1 .information-item .info h4 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: var(--heading);
+}
+
+.contact-info-v1 .information-item .info p {
+    margin-bottom: 0;
+    font-size: 18px;
+}
+
+.contact-info-v1 .information-item .info a {
+    color: var(--blue-dark);
+    text-decoration: none;
+}
+
+.contact-info-v1 .information-item .info a:hover {
+    text-decoration: underline;
+}
+
+/* Custom Dropdown Styles */
+.custom-dropdown {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.dropdown-selected {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    background: white;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 5px;
+    transition: all .3s;
+}
+
+.dropdown-selected:hover {
+    border-color: var(--blue-dark);
+}
+
+.dropdown-options {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: white;
+    border: 1px solid #ddd;
+    border-top: none;
+    max-height: 200px;
+    overflow-y: auto;
+    z-index: 1000;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border-radius: 0 0 5px 5px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+}
+
+.dropdown-options li {
+    padding: 12px 15px;
+    cursor: pointer;
+    border-bottom: 1px solid #eee;
+    transition: all .3s;
+}
+
+.dropdown-options li:hover {
+    background-color: var(--blue-dark);
+    color: white;
+}
+
+.dropdown-options li:last-child {
+    border-bottom: none;
+}
+
+.address-display {
+    margin-top: 15px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+    border-left: 4px solid var(--blue-dark);
+}
+
+.address-display p {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.location-info-text {
+    margin-bottom: 15px;
+    color: var(--text-color);
+}
+
+/* Contact Form Styles */
+.contact-area-v3 .contact-wrapper {
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+}
+
+.contact-form .form_group {
+    margin-bottom: 25px;
+}
+
+.contact-form .form_control {
+    width: 100%;
+    height: 55px;
+    padding: 0 20px;
+    border: 1px solid #e1e1e1;
+    border-radius: 5px;
+    background: #fff;
+    font-size: 16px;
+    color: var(--heading);
+    transition: all .3s;
+}
+
+.contact-form .form_control:focus {
+    border-color: var(--blue-dark);
+    outline: none;
+    box-shadow: 0 0 10px rgba(241, 0, 0, 0.1);
+}
+
+.contact-form textarea.form_control {
+    height: 120px;
+    padding: 15px 20px;
+    resize: vertical;
+}
+
+.contact-form .dropdown-label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: var(--heading);
+    cursor: pointer;
+    padding: 12px 15px;
+    border: 1px solid #e1e1e1;
+    border-radius: 5px;
+    background: #fff;
+    transition: all .3s;
+}
+
+.contact-form .dropdown-label:hover {
+    border-color: var(--blue-dark);
+}
+
+.contact-form .dropdown-content {
+    border: 1px solid #e1e1e1;
+    border-radius: 5px;
+    padding: 15px;
+    background: white;
+    max-height: 200px;
+    overflow-y: auto;
+    margin-top: 10px;
+}
+
+.contact-form .dropdown-content label {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    cursor: pointer;
+    font-weight: normal;
+    transition: all .3s;
+}
+
+.contact-form .dropdown-content label:hover {
+    color: var(--blue-dark);
+}
+
+.contact-form .dropdown-content input[type="checkbox"] {
+    margin-right: 10px;
+    width: 16px;
+    height: 16px;
+}
+
+/* Map Box */
+.map-box {
+    margin-top: 30px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.1);
+}
+
+.map-box iframe {
+    width: 100%;
+    height: 450px;
+    border: none;
+}
+
+/* Error Styles */
+.contact-form small {
+    display: block;
+    margin-top: 5px;
+    font-size: 14px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .contact-info-v1 .information-item {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .contact-info-v1 .information-item .icon {
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+    
+    .dropdown-options {
+        max-height: 150px;
+    }
+}
+/*---==========================
+    End Contact Section css 
+=========================---*/
