@@ -6,7 +6,7 @@ export default function PreloaderHandler() {
   useEffect(() => {
     // Hide preloader when component mounts (page is ready)
     const hidePreloader = () => {
-      const preloader = document.querySelector('.preloader')
+      const preloader = document.querySelector('.preloader') as HTMLElement
       if (preloader) {
         preloader.style.opacity = '0'
         preloader.style.transition = 'opacity 0.5s ease'

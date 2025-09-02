@@ -234,16 +234,14 @@ https://github.com/imakewebthings/waypoints/blob/master/licenses.txt
 
   /* Private */
   Context.prototype.createThrottledResizeHandler = function() {
-    var self = this
-
-    function resizeHandler() {
-      self.handleResize()
-      self.didResize = false
+    const resizeHandler = () => {
+      this.handleResize()
+      this.didResize = false
     }
 
-    this.adapter.on('resize.waypoints', function() {
-      if (!self.didResize) {
-        self.didResize = true
+    this.adapter.on('resize.waypoints', () => {
+      if (!this.didResize) {
+        this.didResize = true
         Waypoint.requestAnimationFrame(resizeHandler)
       }
     })
@@ -251,16 +249,14 @@ https://github.com/imakewebthings/waypoints/blob/master/licenses.txt
 
   /* Private */
   Context.prototype.createThrottledScrollHandler = function() {
-    var self = this
-    
-    function scrollHandler() {
-      self.handleScroll()
-      self.didScroll = false
+    const scrollHandler = () => {
+      this.handleScroll()
+      this.didScroll = false
     }
 
-    this.adapter.on('scroll.waypoints', function() {
-      if (!self.didScroll || Waypoint.isTouch) {
-        self.didScroll = true
+    this.adapter.on('scroll.waypoints', () => {
+      if (!this.didScroll || Waypoint.isTouch) {
+        this.didScroll = true
         Waypoint.requestAnimationFrame(scrollHandler)
       }
     })
